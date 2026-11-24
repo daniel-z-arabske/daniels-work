@@ -9,4 +9,8 @@ public class App {
     public void setPromenna(int promenna) {  // příklad setter funkce
         this.promenna = promenna;
     }
+
+    public void posunO(double x){
+        this.promenna += x;
+    }
 }
