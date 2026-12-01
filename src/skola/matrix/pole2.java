@@ -33,6 +33,6 @@ public class pole2 {
         for (int i = 0; i < 6; i++){
             lightUp(m, howToLigthUp.TOGGLE);
             Utils.sleep(250);
-        } //nastavit blikikani cele desky
+        }
     }
 }
